@@ -21,13 +21,13 @@ The original exercise statements are kept in Portuguese. Repository documentatio
 
 - **Language:** Java
 - **Recommended JDK:** Java 17 or later
-- **Tools:** JDK command-line tools (\`javac\` and \`java\`)
+- **Tools:** JDK command-line tools (`javac` and `java`)
 
 No build tool is required for the standalone exercise groups currently included in this repository.
 
 ## Repository Structure
 
-\`\`\`text
+```text
 .
 ├── docs/
 │   ├── exercises/       # Exercise statements, grouped by topic
@@ -37,7 +37,7 @@ No build tool is required for the standalone exercise groups currently included 
 ├── images/              # Images referenced by project specifications
 ├── README.md
 └── .gitignore
-\`\`\`
+```
 
 ## Exercise Roadmap
 
@@ -67,44 +67,44 @@ Install a JDK (Java 17 or later) and open a terminal in the directory of the exe
 
 ### Fundamentals
 
-\`\`\`bash
+```bash
 cd src/exercises/fundamentals
 javac -d out *.java
 java -cp out Main
-\`\`\`
+```
 
 To run the square-area exercise instead:
 
-\`\`\`bash
+```bash
 java -cp out AreaDoQuadrado
-\`\`\`
+```
 
 ### Control Structures
 
 Compile the examples:
 
-\`\`\`bash
+```bash
 cd src/exercises/control-structures
 javac -d out *.java
-\`\`\`
+```
 
 Run an exercise by its class name:
 
-\`\`\`bash
+```bash
 java -cp out Tabuada
 java -cp out IMCorporal
 java -cp out ImprimeNum
-\`\`\`
+```
 
 ### Abstraction and Encapsulation
 
-\`\`\`bash
+```bash
 cd src/exercises/abstraction-and-encapsulation
 javac -d out *.java
 java -cp out Main
-\`\`\`
+```
 
-Each exercise group is compiled independently. The generated \`out/\` directory is ignored by Git.
+Each exercise group is compiled independently. The generated `out/` directory is ignored by Git.
 
 ## Learning Progress
 
